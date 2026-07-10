@@ -1,0 +1,221 @@
+.hero-financial {
+    background-color: #f7f8fc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-title {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.hero-title-arrow, .hero-title h2 {
+    margin: 0px;
+}
+
+.hero-title h2 {
+    font-size: 42px;
+    font-weight: bold;
+    color: #111;
+}
+
+.hero-title-arrow {
+    background-color: #16d07e;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 8px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.arrow-link {
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.hero-title-link {
+    color: #16d07e;
+    text-decoration: underline;
+    text-decoration-color: #16d07e;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 3px;
+}
+
+.hero-title-body {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-title-body p {
+    max-width: 600px;
+    width: 100%;
+    letter-spacing: 0.5px;
+    line-height: 22px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.tab {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+    font-size: medium;
+    font-weight: 600;
+    background-color: #f8f9fd;
+    border-style: none;
+    border-radius: 15px;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3 ease;
+}
+
+.tab:hover {
+    background-color: rgb(221, 221, 221);
+}
+
+.tab.active {
+    position: relative;
+    border-style: solid;
+    border-color: #16d07e;
+    border-width: 2px;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    background-color: #f8f9fd;
+
+    left: 50%;
+    bottom: -13px;
+    transform: translateX(-50%) rotate(45deg);
+    width: 20px;
+    height: 20px;
+    border-bottom: 2px solid #16d07e;
+    border-right: 2px solid #16d07e;
+    border-radius: 4px;
+}
+
+.tab.active:hover::after {
+    background-color: rgb(221, 221, 221);
+}
+
+.tab-content {
+    display: none;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tab-content.active {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.start {
+    display: inline-flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid #16d07e;
+    border-radius: 6px; 
+    padding: 0 15px 0 0;
+    gap: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.start .now{
+    color: white;
+    background-color: #16d07e;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0; 
+    height: 100%; 
+    display: flex;
+    align-items: center;
+}
+
+.keterangan {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    flex: 1;
+    text-align: left;
+
+}
+
+.discover {
+    border-radius: 20px;
+    border-style: none;
+    max-width: 50%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+
+    .hero-title h2 {
+        font-size: 32px;
+    }
+
+    .hero-title-arrow {
+        padding: 2px 8px;
+    }
+
+    .arrow-link {
+        font-size: 20px;
+    }
+
+    .tab-content.active {
+        flex-direction: column-reverse; 
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .discover {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .keterangan {
+        width: 100%;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    .btn {
+        gap: 10px;
+        padding: 0 15px;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .tab {
+        padding-left: 15px;
+        padding-right: 15px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        font-size: small;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+}
