@@ -3,18 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link href="style/style.css" rel="stylesheet" />
+    <link href="style/header-hero.css" rel="stylesheet" />
     <link href="style/style_Financial_Freedom.css" rel="stylesheet" />
     <link href="style/style_social_impact.css" rel="stylesheet" />
     <title>Latihan Palpod 1</title>
   </head>
   <body>
     <!-- Ahmad -->
-    <header id="header-xenon"></header>
+    <header id="header-xenon" class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Xenon home">
+          <span class="brand-mark">N</span>
+          <span>XENON</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu">
+          <a href="#">Home</a>
+          <a href="#financial-freedom">Product</a>
+          <a href="#">Features</a>
+          <a href="#">How It Works</a>
+          <a href="#">Tools</a>
+          <a href="#">More</a>
+        </div>
+
+        <a class="nav-cta" href="#">Apply Now</a>
+      </nav>
+    </header>
 
     <main>
       <!-- Ahmad -->
-      <section id="unlock-business"></section>
+      <section id="unlock-business" class="hero-xenon">
+        <div class="hero-copy">
+          <h1>Unlock Your Business Potential with Xenon Bank</h1>
+          <p>
+            Achieve business success with Xenon Bank. Our comprehensive financial
+            solutions help unlock your business potential and take your vision to
+            the next level.
+          </p>
+          <a class="hero-cta" href="#">
+            <span>Apply Now</span>
+            <span class="hero-cta-icon">-&gt;</span>
+          </a>
+
+          <div class="award-note" aria-label="Awards">
+            <span class="award-icons">***</span>
+            <span>2023 The world's best digital cards</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-photo-wrap">
+            <img src="images/hero-banker.png" alt="" />
+          </div>
+          <div class="hero-feature-list">
+            <span></span>
+            <p>Fast, easy loan application</p>
+            <span></span>
+            <p>Flexible repayment options</p>
+            <span></span>
+            <p>Competitive interest rates</p>
+          </div>
+          <div class="hero-users">
+            <div class="user-stack">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <strong>12M</strong>
+            <small>Active Users</small>
+          </div>
+        </div>
+      </section>
 
       <!-- Jack -->
       <section class="hero-financial" id="financial-freedom">
@@ -143,9 +209,8 @@
         </section>
     </main>
 
-    <script src="js/script_tab_financial_freedom.js" defer></script>
+    <script src="js/script.js" defer></script>
     <script src="js/script_tab_financial_freedom.js" defer></script>
     <script src="js/script_social_impact.js" defer></script>
-</body>
   </body>
 </html>
